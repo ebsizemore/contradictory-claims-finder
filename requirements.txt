@@ -1,0 +1,5 @@
+anthropic>=0.80
+sentence-transformers>=3.0
+beautifulsoup4>=4.12
+requests>=2.31
+numpy>=1.26
